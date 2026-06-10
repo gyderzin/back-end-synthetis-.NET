@@ -31,7 +31,9 @@ public class ModeloService
             Descricao = m.Descricao ?? string.Empty,
             Equipe = m.Equipe ?? string.Empty,
             ModeloAutomacao = m.ModeloAutomacao ?? string.Empty,
-            Termografia = m.Termografia
+            Termografia = m.Termografia,
+            CriadoPor = m.CriadoPor,
+            CriadoEm = m.CriadoEm
         }).ToList();
     }
     // --------------------------------------------------------
@@ -97,7 +99,9 @@ public class ModeloService
 
             CriadoEm = DateTime.UtcNow,
 
-            AtualizadoEm = DateTime.UtcNow
+            AtualizadoEm = DateTime.UtcNow,
+
+            CriadoPor = request.CriadoPor.Trim()
         };
 
         _context.Modelos.Add(novoModelo);

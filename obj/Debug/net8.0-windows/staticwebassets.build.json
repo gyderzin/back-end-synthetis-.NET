@@ -1,1 +1,11 @@
-{"Version":1,"Hash":"bbymeNFTTfEyqo40lIlEAyRwbBpf9Fl6qtH4vOv6N6w=","Source":"BackEnd_Synthetis","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
+{
+  "Version": 1,
+  "Hash": "0SzrjeBEihIMuAYkU3OKCOJHfkMxk3mRHfqj/LLo+5E=",
+  "Source": "BackEnd_Synthetis",
+  "BasePath": "_content/BackEnd_Synthetis",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

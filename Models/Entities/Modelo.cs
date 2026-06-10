@@ -31,4 +31,6 @@ public class Modelo
 
     [Column("atualizado_em")]
     public DateTime AtualizadoEm { get; set; }
+    [Column ("criado_por")]
+    public string CriadoPor {get; set;} = string.Empty;
 }

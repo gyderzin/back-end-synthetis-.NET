@@ -21,4 +21,7 @@ public class CriarModeloRequest
 
     [FromForm(Name = "termografia")]
     public bool Termografia { get; set; }
+
+    [FromForm(Name = "criadoPor")]
+    public string CriadoPor { get; set; } = string.Empty;
 }
